@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+      active       0.10      0.36      0.16        28
+     private       0.86      0.61      0.72       438
+      public       0.20      0.35      0.26        78
+
+    accuracy                           0.56       544
+   macro avg       0.39      0.44      0.38       544
+weighted avg       0.73      0.56      0.62       544
